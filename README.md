@@ -38,7 +38,7 @@ The `[chunks used]` lines are a debug switch (`DEBUG = True` in `rag_bot.py`). I
 I used Python 3.14, but any recent Python 3 should work.
 
 ```
-pip install google-genai python-dotenv chromadb
+pip install -r requirements.txt
 ```
 
 Get an API key from Google AI Studio and put it in a file called `.env` next to the scripts:
